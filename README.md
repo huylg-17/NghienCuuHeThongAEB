@@ -16,6 +16,7 @@ Nghiên cứu sử dụng công cụ AEB Simulator để thiết lập các tìn
 
 
 4. Thành viên và phân công nhiệm vụ
+
 | STT | Họ và tên | Nhiệm vụ |
 |---|---|---|
 | 1 | Trương Bích Vân | Mục 4.1, 4.3–4.5, 5.1: Chọn công cụ, thiết kế thuật toán, thực hiện 29 lượt mô phỏng, thu thập CSV và trình diễn. Phụ lục A, D. |
