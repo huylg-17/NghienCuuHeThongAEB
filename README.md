@@ -55,11 +55,18 @@ TieuLuan-AEB/
 - Microsoft Excel: Quản lý bảng công việc, dữ liệu thực nghiệm và kết quả phân tích.
 - AEB Simulator: Thiết lập tình huống, thực hiện mô phỏng và xuất dữ liệu thực nghiệm.
 
-8. Quy trình làm việc  
+8. Quy trình làm việc
+   
 -Thống nhất đề tài, mục tiêu, phạm vi và nội dung nghiên cứu.
+
 -Xây dựng Project Charter, WBS và Product Backlog.
+
 -Phân công nhiệm vụ cho từng thành viên.
+
 -Tiến hành nghiên cứu, xây dựng mô hình và thực hiện mô phỏng.
+
 -Thu thập, xử lý và phân tích dữ liệu thực nghiệm.
+
 -Tổng hợp nội dung, hoàn thiện báo cáo và kiểm tra kết quả.
+
 -Cập nhật tài liệu và sản phẩm lên GitHub.
