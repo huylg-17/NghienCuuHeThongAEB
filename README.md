@@ -44,7 +44,6 @@ TieuLuan-AEB/
 │   └── Bao_Cao_AEB.docx
 │
 ├── 03_MoPhong_ThucNghiem/
-│   ├── README_MoPhong.md
 │   ├── Du_Lieu_CSV/
 │
 └── 04_BaoCao_CuoiCung/
