@@ -38,6 +38,7 @@ TieuLuan-AEB/
 ├── README.md
 │
 ├── 01_QuanLyDuAn/
+│   ├── De_Cuong_Tieu_Luan_AEB.docx
 │   └── Product_Backlog_AEB.xlsx
 │
 ├── 02_NoiDung_NghienCuu/
